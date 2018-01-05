@@ -11,7 +11,7 @@ The script firstly identifies the VMs connected to AAA-OLD-192.168.100.0m24, the
 
 ![script_exe](https://github.com/germanium-git/vCD/blob/master/examples/vcd_orgnetswitchover.png)
 
-The result carried out by script execution ie the primary NIC has been switched over to AAA-192.168.100.0m24
+The result of script execution is that the primary NIC has been switched over to AAA-192.168.100.0m24.
 
 ![new_nw](https://github.com/germanium-git/vCD/blob/master/examples/vApp_new_network.png)
 
